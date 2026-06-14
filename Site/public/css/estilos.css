@@ -1,0 +1,157 @@
+body {
+    background-color: #f8f9fa;
+}
+
+/*Perfil*/
+
+.card-perfil {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.foto-perfil-wrapper {
+    position: relative;
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 20px auto;
+}
+
+.foto-perfil {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #dee2e6;
+}
+
+.btn-foto {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 35px;
+    height: 35px;
+    background-color: #6c757d;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: 2px solid white;
+    text-decoration: none;
+}
+
+.stats-box {
+    text-align: center;
+    min-width: 90px;
+}
+
+.stats-box .numero {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.stats-box .label {
+    font-size: 13px;
+    color: #6c757d;
+}
+
+/*Todo o resto*/
+
+
+.feed-container {
+    max-width: 650px;
+    margin: 40px auto;
+}
+
+.foto-usuario {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.post-card {
+    border-radius: 18px;
+}
+
+textarea {
+    resize: none;
+}
+
+.navbar-rede {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    padding: 15px 0;
+}
+
+.navbar-container {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-logo {
+    font-weight: bold;
+    font-size: 20px;
+    color: #212529;
+    text-decoration: none;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar-link {
+    color: #212529;
+    text-decoration: none;
+    border: 1px solid #ced4da;
+    padding: 6px 12px;
+    border-radius: 10px;
+    background-color: white;
+    font-size: 14px;
+}
+
+.navbar-link:hover {
+    background-color: #e9ecef;
+    color: #212529;
+}
+
+.navbar-search {
+    font-size: 16px;
+}
+
+.usuario-card {
+    transition: 0.2s;
+}
+
+.usuario-card:hover {
+    transform: translateY(-2px);
+}
+
+.foto-perfil-publico {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #dee2e6;
+}
+
+.stats-box {
+    text-align: center;
+    min-width: 90px;
+}
+
+.stats-box .numero {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.stats-box .label {
+    font-size: 13px;
+    color: #6c757d;
+}
